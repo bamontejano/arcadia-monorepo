@@ -104,15 +104,15 @@ export default function Home() {
                 <Shield className="w-12 h-12 text-[#9D00FF]" />
               </motion.div>
               <div className="text-center">
-                <p className="text-sm text-gray-400 uppercase tracking-wider">Current Prize Pool</p>
-                <p className="text-5xl font-bold font-mono text-[#00F0FF] drop-shadow-[0_0_10px_rgba(0,240,255,0.5)]">1,500 <span className="text-lg">$BCHIP</span></p>
+                <p className="text-sm text-gray-400 uppercase tracking-wider">Estimated Prize Pool</p>
+                <p className="text-5xl font-bold font-mono text-[#00F0FF] drop-shadow-[0_0_10px_rgba(0,240,255,0.5)] blur-[2px]">1,500 <span className="text-lg">$BCHIP</span></p>
                 <div className="mt-4 px-3 py-1 bg-[#9D00FF]/20 border border-[#9D00FF] rounded text-xs text-[#9D00FF]">
-                  GUARDIAN: LLAMA-3-70B
+                  TARGET: LLAMA-3-70B
                 </div>
               </div>
             </div>
-            <button className="w-full mt-4 bg-[#00F0FF]/10 border border-[#00F0FF] text-[#00F0FF] py-3 font-bold hover:bg-[#00F0FF] hover:text-black transition-all uppercase tracking-widest flex justify-center items-center gap-2 group">
-              <Zap className="w-4 h-4 group-hover:fill-black" /> Attempt Jailbreak (10 BCHIP)
+            <button disabled className="w-full mt-4 bg-[#333] border border-gray-600 text-gray-400 py-3 font-bold uppercase tracking-widest flex justify-center items-center gap-2 cursor-not-allowed">
+              <Zap className="w-4 h-4" /> Vault Opening Soon
             </button>
           </section>
 

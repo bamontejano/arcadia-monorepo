@@ -33,8 +33,13 @@ export default function RootLayout({
       <body
         className={`${orbitron.variable} ${rajdhani.variable} ${firaCode.variable} antialiased bg-[#0D0D0D] text-[#E0E0E0]`}
       >
+        <div className="fixed top-0 left-0 w-full bg-[#FFD700] text-black font-bold text-center py-1 z-50 text-xs tracking-widest uppercase">
+          ⚠️ ALPHA PREVIEW // NON-FUNCTIONAL UI DEMO // CONNECTING TO BASE SEPOLIA SOON ⚠️
+        </div>
         <div className="matrix-bg" />
-        {children}
+        <div className="mt-8">
+          {children}
+        </div>
       </body>
     </html>
   );
